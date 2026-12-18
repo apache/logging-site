@@ -221,20 +221,6 @@ the attribute behaves exactly as if the operator had written the resolved value 
 a file name opens a file, a host name opens a connection, a script is compiled and run.
 This is the documented behavior of each attribute, and it does not depend on where the value came from.
 
-[NOTE]
-====
-Log4j Core evaluates interpolation expressions **at most once in each evaluation context**:
-once when the configuration is loaded,
-and once for each log event in attributes that are evaluated at runtime
-(see {site-url}/log4j/2.x/manual/lookups.html#evaluation-contexts[lookup evaluation contexts]).
-Within a context, the value returned by a lookup is not evaluated again.
-
-Versions that evaluated lookup results recursively were affected by
-xref:security.adoc#CVE-2021-45046[CVE-2021-45046] and xref:security.adoc#CVE-2021-45105[CVE-2021-45105].
-If you find a way to make Log4j Core evaluate an expression more than once in the same context,
-please report it: it is in scope of our threat model.
-====
-
 [#untrusted-interpolation-configuration-time]
 === Interpolation at configuration time
 
