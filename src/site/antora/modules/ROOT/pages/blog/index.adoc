@@ -17,6 +17,7 @@
 
 = Blog
 
+* 2026-12-20 xref:blog/20261220-welcome-to-the-pmc-ramanathan.adoc[]
 * 2025-07-28 xref:blog/20250728-introduction-to-vex-files.adoc[]
 * 2024-08-12 xref:blog/20240812-log4j-bug-bounty.adoc[]
 * 2024-08-08 xref:blog/20240808-welcome-to-the-pmc-jan.adoc[]
