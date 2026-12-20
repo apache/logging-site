@@ -1,0 +1,31 @@
+////
+    Licensed to the Apache Software Foundation (ASF) under one or more
+    contributor license agreements.  See the NOTICE file distributed with
+    this work for additional information regarding copyright ownership.
+    The ASF licenses this file to You under the Apache License, Version 2.0
+    (the "License"); you may not use this file except in compliance with
+    the License.  You may obtain a copy of the License at
+
+         http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+////
+
+= Welcoming Ramanathan Muthu to the Apache Logging Services PMC
+
+We are happy to announce that Ramanathan Muthu has joined the Apache Logging Services Project Management Committee (PMC).
+
+It was only in May this year that we welcomed Ramanathan as a committer.
+And here we are, welcoming him again, this time to the PMC!
+
+If you follow the development of Apache Log4j, you have probably come across his name quite often already.
+Just to give you an example, Ramanathan helped us https://github.com/apache/logging-log4j2/pull/4392[fix a bug] that could keep a Java application running long after it had finished its work.
+The culprit was an idle thread in Log4j.
+
+Ramanathan, thank you very much for all the work you have done so far and for taking on the additional responsibility.
+
+Welcome to the PMC!
